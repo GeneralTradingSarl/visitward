@@ -1,10 +1,10 @@
-<p align="center"><a href="https://visitward.vercel.app"><img src="images/01-cover.webp" alt="Visitward: it is 9:47 pm, the office is closed, someone just wrote" width="100%"></a></p>
+<p align="center"><a href="https://visitward.netlify.app"><img src="images/01-cover.webp" alt="Visitward: it is 9:47 pm, the office is closed, someone just wrote" width="100%"></a></p>
 
 # Visitward: every enquiry answered, every visit on the way
 
 Visitward answers the people who write to or call a **home services company** (cleaning, plumbing, heating, roofing) the moment they do. It asks what is missing, offers only the times the van can really reach, books the visit, and calls a person when it does not know.
 
-### [Try the live demonstration](https://visitward.vercel.app)
+### [Try the live demonstration](https://visitward.netlify.app)
 
 [How it works](#how-it-works) · [What it changes](#what-it-changes-for-a-company) · [Screens](#screens) · [What is proved](#what-is-proved-and-what-is-not) · [Contact](#contact) · [En français](#en-français)
 
@@ -94,7 +94,7 @@ Visitward répond aux personnes qui écrivent ou appellent une entreprise de ser
 - Il répond seulement avec ce que l'entreprise a écrit. Pour tout le reste, il appelle une personne.
 - Il se relie à la ligne téléphonique (Twilio), à l'agenda et au CRM.
 
-Les écrans sont réels, l'entreprise montrée est inventée, et aucune entreprise réelle ne l'utilise encore. Le code n'est pas publié. [Essayer la démonstration](https://visitward.vercel.app), en français en haut à droite.
+Les écrans sont réels, l'entreprise montrée est inventée, et aucune entreprise réelle ne l'utilise encore. Le code n'est pas publié. [Essayer la démonstration](https://visitward.netlify.app), en français en haut à droite.
 
 ---
 
